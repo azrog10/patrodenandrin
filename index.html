@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-YtEQbzUgsYPr4nykcOpUI1J1WxX4w70nM0OpBW+/BtY=' 'sha256-hARZYLYfjyBWLLguugQ4Jlt0tvh/L4CCpx+s0S9jdpY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Patro de Nandrin — mouvement de jeunesse de 6 à 18 ans à Nandrin</title>
 <meta name="description" content="Le Patro de Nandrin (Patro 4 Horizons) accueille les jeunes de 6 à 18 ans tous les samedis de 14h30 à 17h, rue du Presbytère 7 à Nandrin. Infos pratiques, inscription, documents, staff et camp.">
 <link rel="canonical" href="https://www.patrodenandrin.be/">
@@ -21,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" as="image" href="img/groupe.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/groupe.webp" imagesrcset="img/groupe-800.webp 800w, img/groupe.webp 1600w" imagesizes="(max-width:960px) calc(100vw - 44px), 660px" fetchpriority="high">
 <style>
 @font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(fonts/bricolage-grotesque-latin-ext-a4fe79.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
 @font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(fonts/bricolage-grotesque-latin-a97232.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
@@ -42,9 +44,6 @@
 @font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(fonts/instrument-sans-latin-ext-284bb9.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
 @font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(fonts/instrument-sans-latin-046090.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Patro de Nandrin", "alternateName": ["Patro 4 Horizons", "P4H"], "url": "https://www.patrodenandrin.be/", "logo": "https://www.patrodenandrin.be/img/logo.webp", "image": "https://www.patrodenandrin.be/img/og-image.jpg", "description": "Le Patro de Nandrin (Patro 4 Horizons) accueille les jeunes de 6 à 18 ans tous les samedis de 14h30 à 17h, rue du Presbytère 7 à Nandrin. Infos pratiques, inscription, documents, staff et camp.", "email": "amandinedeflandre710@gmail.com", "telephone": "+32478055789", "address": {"@type": "PostalAddress", "streetAddress": "Rue du Presbytère 7", "postalCode": "4550", "addressLocality": "Nandrin", "addressRegion": "Liège", "addressCountry": "BE"}, "sameAs": ["https://instagram.com/patrodenandrin", "https://facebook.com/groups/1287457695067506"]}</script>
-</head>
-<body>
 <style>
 /* ================= TOKENS ================= */
 :root{
@@ -53,19 +52,21 @@
   --surface-2:#E7EBE3;
   --ink:#15201A;
   --ink-2:#4A5A50;
-  --ink-3:#6F7E74;
+  --ink-3:#58675D;
   --line:#D5DBD0;
   --line-strong:#B8C2B3;
   --pine:#1B3B2F;
   --pine-ink:#F7F5EC;
   --pine-text:#1B4A37;
-  --gold:#8A6A0C;
+  --gold:#7A5D08;
   --gold-fill:#D8B43C;
   --gold-soft:#F4E9C2;
   --band:#13281F;
   --band-ink:#EEF2EC;
   --band-2:#C9D3CC;
-  --wa:#1F8F4E;
+  --wa:#1A7F45;
+  --wa-ink:#FFFFFF;
+  --focus:#1B4A37;
   --shadow:0 1px 2px rgba(21,32,26,.06),0 14px 30px -20px rgba(21,32,26,.40);
   --shadow-lift:0 2px 6px rgba(21,32,26,.08),0 26px 44px -24px rgba(21,32,26,.50);
   --chip-s:56%;
@@ -80,7 +81,7 @@
     --surface-2:#1B2721;
     --ink:#E8EEE8;
     --ink-2:#A3B1A8;
-    --ink-3:#7F8E85;
+    --ink-3:#8A988F;
     --line:#27352D;
     --line-strong:#3A4A41;
     --pine:#D8B43C;
@@ -93,6 +94,8 @@
     --band-ink:#E8EEE8;
     --band-2:#A3B1A8;
     --wa:#3DBE72;
+    --wa-ink:#06301A;
+    --focus:#D8B43C;
     --shadow:0 1px 2px rgba(0,0,0,.45),0 14px 30px -20px rgba(0,0,0,.9);
     --shadow-lift:0 2px 6px rgba(0,0,0,.5),0 26px 44px -24px rgba(0,0,0,.95);
     --chip-s:50%;
@@ -105,7 +108,7 @@
   --surface-2:#1B2721;
   --ink:#E8EEE8;
   --ink-2:#A3B1A8;
-  --ink-3:#7F8E85;
+  --ink-3:#8A988F;
   --line:#27352D;
   --line-strong:#3A4A41;
   --pine:#D8B43C;
@@ -118,6 +121,8 @@
   --band-ink:#E8EEE8;
   --band-2:#A3B1A8;
   --wa:#3DBE72;
+  --wa-ink:#06301A;
+  --focus:#D8B43C;
   --shadow:0 1px 2px rgba(0,0,0,.45),0 14px 30px -20px rgba(0,0,0,.9);
   --shadow-lift:0 2px 6px rgba(0,0,0,.5),0 26px 44px -24px rgba(0,0,0,.95);
   --chip-s:50%;
@@ -133,7 +138,13 @@ p{margin:0}
 a{color:inherit}
 img{display:block;max-width:100%;height:auto}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2.5px solid var(--gold-fill);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2.5px solid var(--focus);outline-offset:3px;border-radius:6px}
+.contact,footer,.photos{--focus:#D8B43C}
+.contact .form{--focus:var(--pine-text)}
+.doc-feature{--focus:var(--pine-ink)}
+html{scroll-padding-top:84px}
+h1,h2,h3,h4{overflow-wrap:anywhere}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
 .mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
 .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
@@ -153,8 +164,10 @@ section{scroll-margin-top:76px}
 .btn-gold:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
 .btn-ghost:hover{background:var(--surface-2);transform:translateY(-2px)}
-.btn-wa{background:var(--wa);color:#fff}
+.btn-wa{background:var(--wa);color:var(--wa-ink)}
 .btn-wa:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.btn{max-width:100%}
+@media(max-width:420px){.btn{white-space:normal;text-align:center}}
 .btn-sm{padding:8px 13px;font-size:13.5px}
 .btn-sm svg{width:15px;height:15px}
 
@@ -183,8 +196,8 @@ section{scroll-margin-top:76px}
 @media(max-width:940px){
   .burger{display:inline-flex}
   .nav-links{position:absolute;left:12px;right:12px;top:70px;flex-direction:column;align-items:stretch;gap:2px;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lift);
-    opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.7,.3,1)}
-  .nav.open .nav-links{opacity:1;transform:none;pointer-events:auto}
+    opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;visibility:hidden;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.7,.3,1),visibility 0s linear .22s}
+  .nav.open .nav-links{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.7,.3,1),visibility 0s}
   .nav-links a{padding:12px 14px;font-size:16px}
   .nav-links a.on::after{display:none}
   .nav .btn{margin:6px 0 0}
@@ -314,8 +327,9 @@ a.fact:hover{background:var(--surface-2)}
 .ev.is-off{background:repeating-linear-gradient(135deg,transparent 0 7px,color-mix(in srgb,var(--line) 55%,transparent) 7px 8px)}
 .ev.is-off .t b{color:var(--ink-3);font-weight:500}
 .ev.is-special .t b::before{background:var(--gold-fill)}
-.ev.past{opacity:.42}
-.ev.past.is-off{opacity:.32}
+.ev.past .d,.ev.past .t b,.ev.past .t em{color:var(--ink-3)}
+.ev.past .t b{font-weight:500}
+.ev.past .t b::before{opacity:.4}
 .ev.next-ev{background:var(--gold-soft);box-shadow:inset 0 0 0 1.5px var(--gold-fill);opacity:1}
 .ev.next-ev .t b::after{content:"Prochain";margin-left:8px;font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;border-radius:5px;background:var(--gold-fill);color:#1a1606;vertical-align:2px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:13.5px;color:var(--ink-3)}
@@ -384,6 +398,7 @@ a.fact:hover{background:var(--surface-2)}
 .contact h2{color:var(--band-ink)}
 .contact .lede{color:var(--band-2)}
 .contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px;align-items:start}
+.contact-grid>*{min-width:0}
 @media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:30px}}
 .quick{display:grid;gap:10px;margin-top:26px}
 .qa{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;text-decoration:none;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .2s ease,transform .2s cubic-bezier(.2,.7,.3,1),border-color .2s ease}
@@ -392,7 +407,8 @@ a.fact:hover{background:var(--surface-2)}
 .qa .ic.wa{background:#25D366;color:#06301a}
 .qa .ic svg{width:20px;height:20px}
 .qa b{display:block;font-weight:600;font-size:15.5px}
-.qa span{font-size:13.5px;color:var(--band-2)}
+.qa span{font-size:13.5px;color:var(--band-2);overflow-wrap:anywhere}
+.qa>span:nth-child(2){min-width:0}
 .qa .arr{margin-left:auto;opacity:.5;font-size:18px}
 .form{background:var(--surface);color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
 .form h3{font-size:22px;margin-bottom:6px}
@@ -407,6 +423,7 @@ a.fact:hover{background:var(--surface-2)}
 .send-k{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:4px 0 8px}
 .send{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .send .btn{width:100%;padding:12px 12px}
+@media(max-width:400px){.form{padding:20px 16px}.send{grid-template-columns:1fr}}
 @media(max-width:420px){.send{grid-template-columns:1fr}}
 .form-note a{color:inherit}
 .form-note{font-size:12.5px;color:var(--ink-3);margin-top:10px;text-align:center}
@@ -424,6 +441,8 @@ a.fact:hover{background:var(--surface-2)}
 footer{background:var(--band);color:var(--band-2);border-top:1px solid rgba(255,255,255,.08);padding:34px 0 40px;font-size:13.5px}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 .foot .brand-name{color:var(--band-ink)}
+.foot .brand{flex:1 1 auto;min-width:0}
+.foot .brand-sub{color:var(--band-2);white-space:normal}
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 18px}
 .foot nav a{text-decoration:none;color:var(--band-2)}
 .foot nav a:hover{color:var(--band-ink)}
@@ -434,14 +453,15 @@ footer{background:var(--band);color:var(--band-2);border-top:1px solid rgba(255,
 /* mobile action bar */
 .mbar{display:none}
 @media(max-width:760px){
-  body{padding-bottom:78px}
+  footer{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+  html{scroll-padding-bottom:calc(110px + env(safe-area-inset-bottom))}
   .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;padding:8px;border-radius:18px;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--shadow-lift);
-    transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.7,.3,1)}
-  .mbar.show{transform:none}
+    transform:translateY(130%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.7,.3,1),visibility 0s linear .35s}
+  .mbar.show{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,.7,.3,1),visibility 0s}
   .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 4px;border-radius:12px;text-decoration:none;font-size:12px;font-weight:600;color:var(--ink)}
   .mbar a svg{width:21px;height:21px}
   .mbar a.call{background:var(--pine);color:var(--pine-ink)}
-  .mbar a.wa{background:var(--wa);color:#fff}
+  .mbar a.wa{background:var(--wa);color:var(--wa-ink)}
   .mbar a.mail{background:var(--surface-2)}
 }
 
@@ -486,19 +506,23 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
   html{scroll-behavior:auto}
 }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Patro de Nandrin", "alternateName": ["Patro 4 Horizons", "P4H"], "url": "https://www.patrodenandrin.be/", "logo": "https://www.patrodenandrin.be/img/logo.webp", "image": "https://www.patrodenandrin.be/img/og-image.jpg", "description": "Le Patro de Nandrin (Patro 4 Horizons) accueille les jeunes de 6 à 18 ans tous les samedis de 14h30 à 17h, rue du Presbytère 7 à Nandrin. Infos pratiques, inscription, documents, staff et camp.", "email": "amandinedeflandre710@gmail.com", "telephone": "+32478055789", "address": {"@type": "PostalAddress", "streetAddress": "Rue du Presbytère 7", "postalCode": "4550", "addressLocality": "Nandrin", "addressRegion": "Liège", "addressCountry": "BE"}, "sameAs": ["https://instagram.com/patrodenandrin", "https://facebook.com/groups/1287457695067506"]}</script>
+</head>
+<body>
 
-<script>document.documentElement.classList.add("js");</script>
+
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.P4H)document.documentElement.classList.remove("js")},3000);</script>
 
 <a class="skip" href="#main">Aller au contenu</a>
 
 <!-- ================= NAV ================= -->
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="#accueil" aria-label="Patro de Nandrin — accueil">
-      <img src="img/logo.webp" alt="Logo Patro 4 Horizons Nandrin" width="40" height="40">
+    <a class="brand" href="#accueil">
+      <img src="img/logo-176.webp" alt="" width="40" height="40">
       <span><span class="brand-name">Patro de Nandrin</span><span class="brand-sub">Patro 4 Horizons</span></span>
     </a>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
     <nav class="nav-links" id="menu" aria-label="Navigation principale">
       <a href="#accueil">Accueil</a>
       <a href="#informations">Informations</a>
@@ -529,8 +553,8 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
         <p class="sign rise d4">— L'équipe du Patro de Nandrin.</p>
       </div>
       <figure class="photo rise d2" style="margin:0">
-        <img src="img/groupe.webp" alt="Photo de groupe des animés et animateurs du Patro de Nandrin sur la plaine" width="1600" height="1066" fetchpriority="high">
-        <img class="badge" src="img/logo.webp" alt="" width="86" height="86">
+        <img src="img/groupe.webp" srcset="img/groupe-800.webp 800w, img/groupe.webp 1600w" sizes="(max-width:960px) calc(100vw - 44px), 660px" alt="Photo de groupe des animés et animateurs du Patro de Nandrin sur la plaine" width="1600" height="1066" fetchpriority="high">
+        <img class="badge" src="img/logo-176.webp" alt="" width="86" height="86">
         <figcaption>Le Patro au complet</figcaption>
       </figure>
     </div>
@@ -567,9 +591,9 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
         <p class="lede" style="margin-top:14px">Des activités différentes et adaptées sont prévues pour que vos enfants s'amusent au maximum avec des animateurs motivés et créatifs.</p>
       </div>
       <div class="reveal">
-        <button class="map-btn" type="button" data-lightbox="map" aria-label="Agrandir la carte d'accès">
-          <img src="img/carte-acces.webp" alt="Plan d'accès aux locaux du Patro, rue du Presbytère à Nandrin, avec les changements de circulation" width="1400" height="1050" loading="lazy">
-          <span class="map-cap"><b>Voici une carte pour vous aider à nous trouver le samedi !</b><span class="warn">⚠ Attention aux changements routiers</span></span>
+        <button class="map-btn" type="button" data-lightbox="map">
+          <img src="img/carte-acces.webp" srcset="img/carte-acces-700.webp 700w, img/carte-acces.webp 1400w" sizes="(max-width:900px) calc(100vw - 44px), 640px" alt="Plan d'accès aux locaux du Patro, rue du Presbytère à Nandrin, avec les changements de circulation" width="1400" height="1050" loading="lazy">
+          <span class="map-cap"><b>Voici une carte pour vous aider à nous trouver le samedi !</b><span class="warn">⚠ Attention aux changements routiers</span><span class="sr-only"> (agrandir la carte)</span></span>
         </button>
       </div>
     </div>
@@ -739,10 +763,10 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
         <h2 style="font-size:clamp(29px,3.7vw,44px);margin:12px 0 14px">Une question ? Contactez-nous.</h2>
         <p class="lede">Si d'autres questions persistent encore, alors n'hésitez plus : appelez, envoyez un WhatsApp ou utilisez le formulaire. Nous sommes aussi à votre disposition avant les rassemblements.</p>
         <div class="quick">
-          <a class="qa" href="tel:+32478055789" data-track="call"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 4.6 1.8V18a2.5 2.5 0 0 1-2.5 2.5A15.5 15.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg></span><span><b>Appeler la Présidente</b><span>Amandine Deflandre · +32 478 05 57 89</span></span><span class="arr">→</span></a>
+          <a class="qa" href="tel:+32478055789" data-track="call"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 4.6 1.8V18a2.5 2.5 0 0 1-2.5 2.5A15.5 15.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg></span><span><b>Appeler la Présidente</b><span>Amandine Deflandre · +32 478 05 57 89</span></span><span class="arr">→</span></a>
           <a class="qa" href="https://wa.me/32478055789?text=Bonjour%2C%20j%27ai%20une%20question%20pour%20le%20Patro%20de%20Nandrin%20%3A%20" target="_blank" rel="noopener"><span class="ic wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5z"/><circle cx="8.6" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="12.4" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="11.6" r=".9" fill="currentColor" stroke="none"/></svg></span><span><b>Écrire sur WhatsApp</b><span>Réponse directe sur votre téléphone</span></span><span class="arr">→</span></a>
           <a class="qa" href="mailto:amandinedeflandre710@gmail.com" data-mail><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span><span><b>Envoyer un e-mail</b><span>amandinedeflandre710@gmail.com</span></span><span class="arr">→</span></a>
-          <a class="qa" href="tel:+32456164603"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 4.6 1.8V18a2.5 2.5 0 0 1-2.5 2.5A15.5 15.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg></span><span><b>Appeler le Vice-Président</b><span>Matthieu Leblanc · +32 456 16 46 03</span></span><span class="arr">→</span></a>
+          <a class="qa" href="tel:+32456164603"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 4.6 1.8V18a2.5 2.5 0 0 1-2.5 2.5A15.5 15.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg></span><span><b>Appeler le Vice-Président</b><span>Matthieu Leblanc · +32 456 16 46 03</span></span><span class="arr">→</span></a>
         </div>
         <p style="margin-top:26px;font-weight:600">Voici nos réseaux pour ne jamais rien manquer 😉</p>
         <div class="socials">
@@ -765,8 +789,8 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
             <option>Devenir animateur</option>
           </select>
         </div>
-        <div class="field"><label for="f-name">Votre nom *</label><input id="f-name" name="nom" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="f-msg">Message *</label><textarea id="f-msg" name="message" required placeholder="Bonjour, …"></textarea></div>
+        <div class="field"><label for="f-name">Votre nom *</label><input id="f-name" name="nom" type="text" autocomplete="name" maxlength="80" required></div>
+        <div class="field"><label for="f-msg">Message *</label><textarea id="f-msg" name="message" maxlength="1500" required placeholder="Bonjour, …"></textarea></div>
         <p class="send-k">Envoyer avec</p>
         <div class="send">
           <button class="btn btn-wa" type="button" data-send="wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5z"/><circle cx="8.6" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="12.4" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="11.6" r=".9" fill="currentColor" stroke="none"/></svg>WhatsApp</button>
@@ -785,7 +809,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#accueil"><img src="img/logo.webp" alt="" width="40" height="40"><span><span class="brand-name">Patro de Nandrin</span><span class="brand-sub">Rue du Presbytère 7 · 4550 Nandrin</span></span></a>
+      <a class="brand" href="#accueil"><img src="img/logo-176.webp" alt="" width="40" height="40"><span><span class="brand-name">Patro de Nandrin</span><span class="brand-sub">Rue du Presbytère 7 · 4550 Nandrin</span></span></a>
       <nav aria-label="Pied de page">
         <a href="#accueil">Accueil</a><a href="#informations">Informations</a><a href="#calendrier">Calendrier</a><a href="#documents">Documents</a><a href="#staff">Staff</a><a href="#photos">Photos</a><a href="#camp">Camp</a><a href="#contact">Contact</a>
       </nav>
@@ -798,11 +822,11 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
 </footer>
 
 <!-- mobile action bar -->
-<div class="mbar" id="mbar" aria-label="Contact rapide">
+<nav class="mbar" id="mbar" aria-label="Contact rapide">
   <a class="call" href="tel:+32478055789"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.6l1.8 4.6-2.3 1.4a11 11 0 0 0 5.4 5.4l1.4-2.3 4.6 1.8V18a2.5 2.5 0 0 1-2.5 2.5A15.5 15.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg>Appeler</a>
   <a class="wa" href="https://wa.me/32478055789?text=Bonjour%2C%20j%27ai%20une%20question%20pour%20le%20Patro%20de%20Nandrin%20%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5z"/><circle cx="8.6" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="12.4" cy="11.6" r=".9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="11.6" r=".9" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
   <a class="mail" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Écrire</a>
-</div>
+</nav>
 
 <!-- contact sheet -->
 <dialog id="sheet" aria-labelledby="sheet-name">
@@ -837,7 +861,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
 <dialog id="lightbox" class="lightbox" aria-label="Carte d'accès">
   <div class="sheet">
     <button class="x" type="button" data-close aria-label="Fermer">×</button>
-    <img id="lb-img" alt="Plan d'accès aux locaux du Patro de Nandrin" width="1400" height="1050">
+    <img id="lb-img" src="img/carte-acces.webp" loading="lazy" alt="Plan d'accès aux locaux du Patro de Nandrin" width="1400" height="1050">
     <p class="cap">Voici une carte pour vous aider à nous trouver le samedi ! Attention aux changements routiers !</p>
   </div>
 </dialog>
@@ -846,6 +870,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
 
 <script>
 (function(){
+  window.P4H=1;
   var C={presTel:"+32478055789",presMail:"amandinedeflandre710@gmail.com",wa:"32478055789"};
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -860,6 +885,7 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
   onScroll();window.addEventListener("scroll",onScroll,{passive:true});
   burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o?"true":"false")});
   $$("#menu a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");burger.setAttribute("aria-expanded","false")})});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("open")){nav.classList.remove("open");burger.setAttribute("aria-expanded","false");burger.focus()}});
   var links=$$("#menu a:not(.btn)");
   if("IntersectionObserver" in window){
     var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id=e.target.id;links.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+id)})}})},{rootMargin:"-45% 0px -50% 0px"});
@@ -878,11 +904,11 @@ dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.3,1)}
   }
 
   /* copy IBAN */
-  $$("[data-copy]").forEach(function(b){b.addEventListener("click",function(){
-    var v=b.getAttribute("data-copy"),el=document.getElementById(b.getAttribute("data-copy-el")||"iban"),msg=b.getAttribute("data-copy-msg")||"Numéro de compte copié",orig=b.innerHTML;
-    function ok(){if(!b.hasAttribute("data-copy-el")){b.textContent="Copié ✓";setTimeout(function(){b.innerHTML=orig},1800)}say(msg)}
-    try{navigator.clipboard.writeText(v).then(ok,function(){fallback()})}catch(e){fallback()}
-    function fallback(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){say("Sélectionné — faites Ctrl+C")}}
+  $$("[data-copy]").forEach(function(b){var label=b.innerHTML,timer;b.addEventListener("click",function(){
+    var v=b.getAttribute("data-copy"),el=document.getElementById(b.getAttribute("data-copy-el")||"iban"),msg=b.getAttribute("data-copy-msg")||"Numéro de compte copié";
+    function ok(){if(!b.hasAttribute("data-copy-el")){b.textContent="Copié ✓";clearTimeout(timer);timer=setTimeout(function(){b.innerHTML=label},1800)}say(msg)}
+    function fallback(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(err){say("Sélectionné — faites Ctrl+C")}}
+    try{navigator.clipboard.writeText(v).then(ok,fallback)}catch(err){fallback()}
   })});
 
   /* staff filter */

@@ -39,6 +39,14 @@ MODIFIER LE SITE (aucun logiciel à installer)
     dépôt > History (horloge) > ouvrir la modification > "Revert" ou recopier
     l'ancienne version. Toutes les versions sont conservées.
 
+SÉCURITÉ (à lire avant de modifier index.html)
+  index.html contient une protection (Content-Security-Policy) qui n'autorise que
+  les deux blocs <script> d'origine. Modifier un texte, une date, un prix ou le
+  calendrier ne pose aucun problème. En revanche, si on modifie le code entre
+  <script> et </script>, le navigateur le bloque : les animations et boutons ne
+  fonctionnent plus (le contenu reste lisible). Pour toute modification du code,
+  envoyer index.html à Claude.
+
 METTRE À JOUR LE CALENDRIER
   Dans index.html, rechercher "data-date". Chaque samedi est une ligne du type :
     <li class="ev is-patro" data-date="2026-11-14"><span class="d"><small>sam.</small>14/11</span><span class="t"><b>Patro</b></span></li>
